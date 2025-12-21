@@ -19,7 +19,7 @@ wardrobe-ai generates three style-appropriate looks using real-time weather, use
 - Suparbase is integrated - tables and relations are explained in `supabase/migration`.
 
 ---
-## Screenshots  
+## [See how it looks](https://www.canva.com/design/DAG8KSK5lyc/NuAiCZkRxeRZ8JIoPKebWQ/watch?utm_content=DAG8KSK5lyc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h432e1255f0)
 ---
 ## Running the Project  
 npm install
