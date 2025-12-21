@@ -15,6 +15,7 @@ wardrobe-ai generates three style-appropriate looks using real-time weather, use
 - Generates three outfit recommendations per request  
 - Each outfit uses a minimal palette ( <= 3 colors) 
 - Color combinations are intentionally harmonious (set in the code)
+- LLM integration is present, but it only activates when VITE_OPENAI_API_KEY is set; otherwise the app falls back to local heuristics.
 
 ---
 ## Screenshots  
